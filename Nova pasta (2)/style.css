@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+:root {
+    --cor-principal: #9ecbff;
+    --cor-secundaria: #14213d;
+    --cor-destaque: #C92BFC;
+    --cor-neon: #00f7ff;
+    --bg-gradiente: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    color: var(--cor-principal);
+    background: var(--bg-gradiente);
+    margin: 0;
+    padding: 0;
+}
+
+/* Títulos */
+h1, h2, h5 {
+    font-weight: 700;
+    text-shadow: 0 0 8px var(--cor-neon), 0 0 16px var(--cor-neon);
+}
+
+/* Destaque do h1 em neon gradiente */
+h1 {
+    background: linear-gradient(90deg, var(--cor-destaque), var(--cor-neon));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 6px var(--cor-neon), 0 0 14px var(--cor-destaque);
+}
+
+/* Textos principais */
+.lead, .btn-link {
+    color: var(--cor-destaque);
+    font-weight: 700;
+    text-shadow: 0 0 6px var(--cor-destaque);
+}
+
+a, .btn-link:hover {
+    color: var(--cor-principal);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--cor-neon);
+    text-shadow: 0 0 8px var(--cor-neon), 0 0 16px var(--cor-neon);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    background: rgba(20, 33, 61, 0.9);
+    color: var(--cor-principal);
+    box-shadow: 0 0 10px rgba(0, 247, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px var(--cor-neon), 0 0 30px var(--cor-neon);
+}
+
+/* Botões */
+.btn-primary {
+    background: var(--cor-destaque);
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 0 6px #fff;
+    box-shadow: 0 0 10px var(--cor-destaque), 0 0 20px var(--cor-destaque);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: var(--cor-neon);
+    color: #000;
+    box-shadow: 0 0 15px var(--cor-neon), 0 0 35px var(--cor-neon);
+    transform: scale(1.08);
+}
